@@ -255,6 +255,10 @@ def run_chatbot():
             
 if __name__ == "__main__":
     run_chatbot()
+    
+    # Navigate to google.com and search langgraph. Can u perform this for 5 concurrent users
+
+    # A user makes multiple requests to the `/api/users` endpoint, and we measure the time it takes to process these requests
 
 
 
